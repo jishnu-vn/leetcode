@@ -6,6 +6,7 @@ A collection of LeetCode questions to ace the coding interview! - Created using 
 ## Array
 |  |
 | ------- |
+| [0053-maximum-subarray](https://github.com/jishnu-vn/leetcode/tree/master/0053-maximum-subarray) |
 | [0075-sort-colors](https://github.com/jishnu-vn/leetcode/tree/master/0075-sort-colors) |
 | [0169-majority-element](https://github.com/jishnu-vn/leetcode/tree/master/0169-majority-element) |
 | [0349-intersection-of-two-arrays](https://github.com/jishnu-vn/leetcode/tree/master/0349-intersection-of-two-arrays) |
@@ -182,6 +183,7 @@ A collection of LeetCode questions to ace the coding interview! - Created using 
 ## Dynamic Programming
 |  |
 | ------- |
+| [0053-maximum-subarray](https://github.com/jishnu-vn/leetcode/tree/master/0053-maximum-subarray) |
 | [0070-climbing-stairs](https://github.com/jishnu-vn/leetcode/tree/master/0070-climbing-stairs) |
 | [0509-fibonacci-number](https://github.com/jishnu-vn/leetcode/tree/master/0509-fibonacci-number) |
 | [1477-find-two-non-overlapping-sub-arrays-each-with-target-sum](https://github.com/jishnu-vn/leetcode/tree/master/1477-find-two-non-overlapping-sub-arrays-each-with-target-sum) |
@@ -281,6 +283,7 @@ A collection of LeetCode questions to ace the coding interview! - Created using 
 ## Divide and Conquer
 |  |
 | ------- |
+| [0053-maximum-subarray](https://github.com/jishnu-vn/leetcode/tree/master/0053-maximum-subarray) |
 | [0169-majority-element](https://github.com/jishnu-vn/leetcode/tree/master/0169-majority-element) |
 | [0191-number-of-1-bits](https://github.com/jishnu-vn/leetcode/tree/master/0191-number-of-1-bits) |
 | [1569-number-of-ways-to-reorder-array-to-get-same-bst](https://github.com/jishnu-vn/leetcode/tree/master/1569-number-of-ways-to-reorder-array-to-get-same-bst) |
