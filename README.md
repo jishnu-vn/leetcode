@@ -9,6 +9,7 @@ A collection of LeetCode questions to ace the coding interview! - Created using 
 | [0053-maximum-subarray](https://github.com/jishnu-vn/leetcode/tree/master/0053-maximum-subarray) |
 | [0075-sort-colors](https://github.com/jishnu-vn/leetcode/tree/master/0075-sort-colors) |
 | [0169-majority-element](https://github.com/jishnu-vn/leetcode/tree/master/0169-majority-element) |
+| [0229-majority-element-ii](https://github.com/jishnu-vn/leetcode/tree/master/0229-majority-element-ii) |
 | [0349-intersection-of-two-arrays](https://github.com/jishnu-vn/leetcode/tree/master/0349-intersection-of-two-arrays) |
 | [0605-can-place-flowers](https://github.com/jishnu-vn/leetcode/tree/master/0605-can-place-flowers) |
 | [1051-height-checker](https://github.com/jishnu-vn/leetcode/tree/master/1051-height-checker) |
@@ -51,6 +52,7 @@ A collection of LeetCode questions to ace the coding interview! - Created using 
 | ------- |
 | [0075-sort-colors](https://github.com/jishnu-vn/leetcode/tree/master/0075-sort-colors) |
 | [0169-majority-element](https://github.com/jishnu-vn/leetcode/tree/master/0169-majority-element) |
+| [0229-majority-element-ii](https://github.com/jishnu-vn/leetcode/tree/master/0229-majority-element-ii) |
 | [0242-valid-anagram](https://github.com/jishnu-vn/leetcode/tree/master/0242-valid-anagram) |
 | [0349-intersection-of-two-arrays](https://github.com/jishnu-vn/leetcode/tree/master/0349-intersection-of-two-arrays) |
 | [0389-find-the-difference](https://github.com/jishnu-vn/leetcode/tree/master/0389-find-the-difference) |
@@ -66,6 +68,7 @@ A collection of LeetCode questions to ace the coding interview! - Created using 
 |  |
 | ------- |
 | [0169-majority-element](https://github.com/jishnu-vn/leetcode/tree/master/0169-majority-element) |
+| [0229-majority-element-ii](https://github.com/jishnu-vn/leetcode/tree/master/0229-majority-element-ii) |
 | [1051-height-checker](https://github.com/jishnu-vn/leetcode/tree/master/1051-height-checker) |
 | [1512-number-of-good-pairs](https://github.com/jishnu-vn/leetcode/tree/master/1512-number-of-good-pairs) |
 | [1603-design-parking-system](https://github.com/jishnu-vn/leetcode/tree/master/1603-design-parking-system) |
@@ -111,6 +114,7 @@ A collection of LeetCode questions to ace the coding interview! - Created using 
 | [0013-roman-to-integer](https://github.com/jishnu-vn/leetcode/tree/master/0013-roman-to-integer) |
 | [0169-majority-element](https://github.com/jishnu-vn/leetcode/tree/master/0169-majority-element) |
 | [0202-happy-number](https://github.com/jishnu-vn/leetcode/tree/master/0202-happy-number) |
+| [0229-majority-element-ii](https://github.com/jishnu-vn/leetcode/tree/master/0229-majority-element-ii) |
 | [0242-valid-anagram](https://github.com/jishnu-vn/leetcode/tree/master/0242-valid-anagram) |
 | [0349-intersection-of-two-arrays](https://github.com/jishnu-vn/leetcode/tree/master/0349-intersection-of-two-arrays) |
 | [0389-find-the-difference](https://github.com/jishnu-vn/leetcode/tree/master/0389-find-the-difference) |
@@ -351,4 +355,5 @@ A collection of LeetCode questions to ace the coding interview! - Created using 
 |  |
 | ------- |
 | [0169-majority-element](https://github.com/jishnu-vn/leetcode/tree/master/0169-majority-element) |
+| [0229-majority-element-ii](https://github.com/jishnu-vn/leetcode/tree/master/0229-majority-element-ii) |
 <!---LeetCode Topics End-->
